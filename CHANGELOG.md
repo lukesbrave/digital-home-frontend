@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.2]
+
+- Paired companion for backend 3.0.2, which adds the backend's Money page. No
+  change to the website application, schema types or migrations. See
+  RELEASE-3.0.2.md.
+
+## [3.0.1]
+
+- Setup guides point to the backend's full fresh-install sequence and its
+  19-file history check. No application or schema change. See RELEASE-3.0.1.md.
+
 ## [3.0.0]
 
 - Paired companion for backend 3.0.0. Website/page events retain their page,

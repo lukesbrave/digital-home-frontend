@@ -1,8 +1,10 @@
-# Frontend 3.0.1
+# Frontend 3.0.2
 
 Verify both published GitHub releases before selecting this target. Pair frontend
-`v3.0.1` with backend `v3.0.1`; a development branch does not establish publication.
-The preceding frontend baseline is 2.5.4. See RELEASE-3.md.
+`v3.0.2` with backend `v3.0.2`; a development branch does not establish publication.
+The preceding frontend baseline is 2.5.4. See RELEASE-3.md. A frontend already at
+3.0.0 or 3.0.1 has no application change to merge for 3.0.2: it carries the paired
+version files and guides only (RELEASE-3.0.2.md).
 
 1. Use the backend's pinned UPGRADE-3.md with the member's existing Simon.
    Snapshot both repositories/database/media, prove recovery, and capture custom
@@ -19,7 +21,7 @@ The preceding frontend baseline is 2.5.4. See RELEASE-3.md.
 4. Run TypeScript, tests, lint and the production build. Verify existing pages,
    articles/images and form-to-lead against the paired backend; check Analytics
    event provenance and old Funnel links. Deploy only with the member's approval,
-   then record frontend VERSION 3.0.1 after verification.
+   then record frontend VERSION 3.0.2 after verification.
 
 ## Historical frontend 2.5.4
 

@@ -1,5 +1,15 @@
 # Starter 3.0 companion
 
+## 3.0.2 release candidate — 2026-12-07 (not published)
+
+Luke asked for the Money screen to be put back into the backend starter and for a
+release to be prepared. Backend branch `claude/money-screen-2026-12-07` restores
+the page; this repository's branch `claude/release-3.0.2-pair` moves VERSION,
+RELEASE-PAIR.json and the guides to 3.0.2 with no website code change. Not merged,
+not tagged, no GitHub release: published latest is still 3.0.1. Merging, tagging
+and publishing both repositories need Luke's word. Statements below that no Money
+screen is bundled describe 3.0.0 and 3.0.1.
+
 ## Publication authorisation — 2026-11-04
 
 Luke approved publishing frontend 3.0.0 together with backend 3.0.0. Use the paired
