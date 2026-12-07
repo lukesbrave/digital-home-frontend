@@ -1,5 +1,17 @@
 # Starter 3.0 companion
 
+## 3.0.2 — publication authorisation 2026-12-07
+
+Luke asked for the Money screen to be put back into the backend starter, then
+approved publishing the pair ("Publish 3.0.2"). Backend 3.0.2 restores the Money
+page; this repository moves VERSION, RELEASE-PAIR.json and the guides to 3.0.2
+with no website code change. The hosted fresh install run before 3.0.1 was not
+repeated for 3.0.2. Verify the pair at
+https://github.com/lukesbrave/digital-home-frontend/releases/tag/v3.0.2 and
+https://github.com/lukesbrave/digital-home-backend/releases/tag/v3.0.2.
+This publishes Starter source; it does not update a member's Home. Statements
+below that no Money screen is bundled describe 3.0.0 and 3.0.1.
+
 ## Publication authorisation — 2026-11-04
 
 Luke approved publishing frontend 3.0.0 together with backend 3.0.0. Use the paired
