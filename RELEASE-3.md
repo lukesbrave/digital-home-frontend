@@ -1,7 +1,7 @@
-# Digital Home Starter 3.0.2 — frontend
+# Digital Home Starter 3.1.0 — frontend
 
 Use this guide with the paired published GitHub releases for backend and frontend
-`v3.0.2`. A development branch alone does not establish release availability.
+`v3.1.0`. A development branch alone does not establish release availability.
 RELEASE-PAIR.json contains the paired versions, application baselines and exact
 migration hashes. VERSION is the public
 Starter version; package.json's internal application package version is separate.
@@ -11,15 +11,16 @@ events, Analytics, payment/fulfilment APIs and preservation/recovery tools.
 The frontend supplies matching schema types and event provenance. From 3.0.2 the
 backend has a Money page at `/crm/money` for products, orders, invoices and client
 projects (see [RELEASE-3.0.2.md](RELEASE-3.0.2.md)); there is no bundled Approvals
-screen. Planning/project/deliverable capabilities remain available
+screen. Backend 3.1.0 adds email campaigns, send safety, social calendar upgrades
+and publishing employee access (see [RELEASE-3.1.0.md](RELEASE-3.1.0.md)). Planning/project/deliverable capabilities remain available
 to agents and custom interfaces. Payouts are records, not automated transfers.
 
 ## New Home
 
 Use the released pair, Node 22+ and the setup guides in their exact tags. Apply
-frontend 001–011 first, then backend 001–008 to the same empty Supabase project;
+frontend 001–011 first, then backend 001–010 to the same empty Supabase project;
 complete the paired Backend release’s `FRESH-INSTALL.md` to record and verify
-all 19 migration files/checksums and `/api/home` module discovery. Configure the member's own accounts and public media.
+all 21 migration files/checksums and `/api/home` module discovery. Configure the member's own accounts and public media.
 Prove owner login, their public pages/images and form-to-one-CRM-lead before
 handover. Email, social, payments, brand work, custom design and Studio are later
 choices; missing optional services do not block a verified foundation.

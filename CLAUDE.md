@@ -41,7 +41,7 @@ Before anything else, check if the user has Node.js installed by running `node -
    - **service_role secret key** (starts with `eyJ...` — keep this secret)
 
 ### Step 2: Run Database Migrations
-Before any SQL or admin creation, use the paired backend release’s `FRESH-INSTALL.md` and run its preflight. The same installer applies all 11 frontend files and 8 backend files and verifies all 19 exact history entries. Continue to admin setup after successful readback. After deployment verify authenticated `/api/home` history and all five module flags.
+Before any SQL or admin creation, use the paired backend release’s `FRESH-INSTALL.md` and run its preflight. The same installer applies all 11 frontend files and 10 backend files and verifies all 21 exact history entries. Continue to admin setup after successful readback. After deployment verify authenticated `/api/home` history and all five module flags.
 
 ### Member database changes
 

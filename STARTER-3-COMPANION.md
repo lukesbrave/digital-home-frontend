@@ -1,5 +1,17 @@
 # Starter 3.0 companion
 
+## 3.1.0 release candidate — 2026-12-18 (not published)
+
+Luke approved porting five groups of upgrades from his own backend to the
+backend starter. Backend branch `release/v3.1.0` carries them with two additive
+backend migrations. This repository's branch `release/v3.1.0` updates
+`src/types/database.ts` to match (byte-identical to the backend's file) and moves
+VERSION, RELEASE-PAIR.json and the guides to 3.1.0. No website code change and
+no frontend migration. TypeScript, the capture tests and the backend's paired
+fresh-install suite (21 files) and the production build pass against this
+checkout. Not pushed, not merged, not tagged, no GitHub
+release: published latest is still 3.0.2. Each of those needs Luke's word.
+
 ## 3.0.2 — publication authorisation 2026-12-07
 
 Luke asked for the Money screen to be put back into the backend starter, then
