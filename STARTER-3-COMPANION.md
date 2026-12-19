@@ -1,6 +1,6 @@
 # Starter 3.0 companion
 
-## 3.1.0 release candidate — 2026-12-18 (not published)
+## 3.1.0 — publication authorisation 2026-12-19
 
 Luke approved porting five groups of upgrades from his own backend to the
 backend starter. Backend branch `release/v3.1.0` carries them with two additive
@@ -9,8 +9,12 @@ backend migrations. This repository's branch `release/v3.1.0` updates
 VERSION, RELEASE-PAIR.json and the guides to 3.1.0. No website code change and
 no frontend migration. TypeScript, the capture tests and the backend's paired
 fresh-install suite (21 files) and the production build pass against this
-checkout. Not pushed, not merged, not tagged, no GitHub
-release: published latest is still 3.0.2. Each of those needs Luke's word.
+checkout. On 2026-12-19 Luke asked for the prepared merge, tag and publish
+step to be carried out. Verify the pair at:
+- https://github.com/lukesbrave/digital-home-backend/releases/tag/v3.1.0
+- https://github.com/lukesbrave/digital-home-frontend/releases/tag/v3.1.0
+
+This publishes Starter source; it does not update a member's Home.
 
 ## 3.0.2 — publication authorisation 2026-12-07
 
