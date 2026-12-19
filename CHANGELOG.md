@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.0]
+
+- Paired companion for backend 3.1.0 (email campaigns and audiences, send
+  safety, Instagram collab posts and reel covers, publishing employee access).
+  `src/types/database.ts` gains the backend's `crm_audiences` table and
+  `social_posts.collaborators` column. No change to the website application
+  and no frontend migration. See RELEASE-3.1.0.md.
+
 ## [3.0.2]
 
 - Paired companion for backend 3.0.2, which adds the backend's Money page. No
